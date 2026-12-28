@@ -2,6 +2,12 @@
    <img src="assets/banner.png" alt="Banner do repositório" width="100%">
 </p>
 
+<p align="center">
+   <img src="assets/diagram.png" alt="Diagrama do repositório" width="100%">
+</p>
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/peressjj/calculadora-java?utm_source=readme&utm_medium=badge)
+
 # Calculadora em Java:
 Calculadora simples com janelas gráficas, feita com `JOptionPane` para estudar Java.
 
